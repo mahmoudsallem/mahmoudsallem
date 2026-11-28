@@ -1,18 +1,35 @@
-<h1 align="center">Hi 👋, I'm Mahmoud Salem</h1>
-<h3 align="center">AI & Machine Learning Engineer @ e& Egypt | LLMs, RAG, vLLM & OpenShift | MLOps & AI Agents</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mahmoud-salem2/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:salem7ouda@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+# Hi 👋, I'm Mahmoud Salem
+### AI & Machine Learning Engineer @ e& Egypt | LLMs, RAG, vLLM & OpenShift | MLOps, Kubernetes & AI Agents
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-salem2/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salem7ouda@gmail.com)
+[![Contributions](https://img.shields.io/badge/Contributions%20(1Y)-4%2C060%2B-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahmoudsallem)
+[![Stars](https://img.shields.io/github/stars/mahmoudsallem?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=f59e0b&logo=github)](https://github.com/mahmoudsallem?tab=repositories)
+
+</div>
 
 ---
 
 ### 🚀 About Me
-- 🤖 **AI & Machine Learning Engineer at e& Egypt** — deploying and optimizing production LLMs on **OpenShift** with **vLLM**, building **multi-modal video-chat agents**, and automating enterprise document workflows with **OCR agents**.
-- 🧠 **Specialties:** Production LLM Serving, Retrieval-Augmented Generation (**RAG**), **AI Agents**, **Arabic NLP**, Low-Latency **TTS / Voice Agents**, and **MLOps**.
-- ☁️ **Infrastructure & DevOps:** Kubernetes, OpenShift, Docker, Terraform, AWS (ECS Fargate, Aurora, CloudFront), Helm, Prometheus/Grafana, CI/CD (GitHub Actions, ArgoCD).
-- 📫 **Reach me:** [salem7ouda@gmail.com](mailto:salem7ouda@gmail.com) · [linkedin.com/in/mahmoud-salem2](https://www.linkedin.com/in/mahmoud-salem2/)
+- 🤖 **AI & Machine Learning Engineer @ e& Egypt** — deploying and optimizing production LLMs on **OpenShift** with **vLLM**, building **multi-modal video-chat agents**, and automating enterprise document workflows with **OCR agents**.
+- 🧠 **Core Focus:** Production LLM Serving, Retrieval-Augmented Generation (**RAG**), **AI Agents**, **Arabic NLP**, Low-Latency **TTS / Voice Agents**, and **MLOps**.
+- ☁️ **Cloud & Platform Engineering:** Kubernetes, OpenShift, Docker, Terraform, AWS (ECS Fargate, Aurora, CloudFront), Helm, Prometheus/Grafana, CI/CD (GitHub Actions, ArgoCD).
+- 🤝 **Active Engineering & Collaboration:** **4,060 contributions** in the past year (**47% Commits · 37% Pull Requests · 16% Issues**), including collaborative SRE/DevOps/K8s work on `kafka-sre-llm` and Kubernetes automation.
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=mahmoudsallem&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="Mahmoud Salem GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoudsallem&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=mahmoudsallem&theme=github-dark&hide_border=true" alt="GitHub Streak" />
+</div>
 
 ---
 
@@ -38,6 +55,7 @@
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 
 **MLOps, Cloud & Infra:**
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
