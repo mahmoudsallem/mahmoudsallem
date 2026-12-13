@@ -50,3 +50,50 @@
 #### AI, LLMs & ML
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/vLLM-000000?style=for-the-badge&logoColor=white" alt="vLLM" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
+</p>
+
+#### Serving & APIs
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+#### Platform & MLOps
+
+<p>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white" alt="OpenShift" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
+  <img src="https://img.shields.io/badge/Linux%20%28RHEL%29-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Linux (RHEL)" />
+</p>
+
+#### Cloud
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/ECS%20Fargate-FF9900?style=for-the-badge&logoColor=white" alt="ECS Fargate" />
+  <img src="https://img.shields.io/badge/SageMaker-FF9900?style=for-the-badge&logoColor=white" alt="SageMaker" />
+  <img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logoColor=white" alt="EC2" />
+  <img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logoColor=white" alt="S3" />
+</p>
+
+---
+
+### 🏆 Certifications
+
+- **AWS Certified Developer – Associate**
+- **AWS Certified Cloud Practitioner**
+- **Red Hat — OpenShift / Containers:** EX180, DO180, DO280
+- **Red Hat — System Administration:** RH124, RH134
+- **Red Hat — Ansible Automation:** RH294
+
+Verified credentials: [Credly profile](https://www.credly.com/users/mahmoud-salem.98fc23ce)
