@@ -88,12 +88,19 @@
 
 ---
 
-### 🏆 Certifications
+### 🏆 Certifications & Training
+
+#### Certifications
 
 - **AWS Certified Developer – Associate**
 - **AWS Certified Cloud Practitioner**
-- **Red Hat — OpenShift / Containers:** EX180, DO180, DO280
-- **Red Hat — System Administration:** RH124, RH134
-- **Red Hat — Ansible Automation:** RH294
 
 Verified credentials: [Credly profile](https://www.credly.com/users/mahmoud-salem.98fc23ce)
+
+#### Training
+
+- **Red Hat System Administration I & II** (RH124, RH134)
+- **Red Hat OpenShift Administration I: Operating a Production Cluster** (DO180)
+- **Red Hat Enterprise Linux Automation with Ansible** (RH294)
+- **Red Hat Certified Specialist in Containers** (EX180)
+- **AWS Academy Graduate - Cloud Foundations** (training badge)
