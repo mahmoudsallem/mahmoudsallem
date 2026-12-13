@@ -36,12 +36,12 @@
 ### 📌 Featured Repositories
 | Project | Focus | Stack |
 |---|---|---|
+| [**vllm-fastapi-serving**](https://github.com/mahmoudsallem/vllm-fastapi-serving) | vLLM inference behind a FastAPI gateway — Docker + Kubernetes/OpenShift | `Python` `FastAPI` `vLLM` `Kubernetes` |
+| [**rag-pipeline-template**](https://github.com/mahmoudsallem/rag-pipeline-template) | hybrid-retrieval RAG pipeline with reranking and evaluation | `Python` `RAG` `Vector Search` `Reranking` |
 | [**m365-copilot-proxy-claude**](https://github.com/mahmoudsallem/m365-copilot-proxy-claude) | Local LLM proxy translating M365 Copilot WebSocket/SignalR into OpenAI & Anthropic APIs with agent tools | `TypeScript` `LLMs` `AI Agents` |
 | [**AWS-architecture-**](https://github.com/mahmoudsallem/AWS-architecture-) | Production 3-tier AWS ECS Fargate architecture with Multi-AZ VPC, CloudFront/WAF, Aurora & Redis | `Terraform` `AWS` `Docker` `Node.js` |
-| [**med-project**](https://github.com/mahmoudsallem/med-project) | Full-stack microservices deployed on Kubernetes via Helm with PostgreSQL, Redis & Prometheus/Grafana | `Kubernetes` `Helm` `Python` `Flask` |
 | [**MLOps-k8s**](https://github.com/mahmoudsallem/MLOps-k8s) | Kubernetes multi-container Pods (Init, Sidecar) & Deployments for production MLOps workflows | `Kubernetes` `Python` `MLOps` |
 | [**chatbot-multi-resourses**](https://github.com/mahmoudsallem/chatbot-multi-resourses) | Multi-source RAG & research agent chatbot (PDFs, URLs, Vector Store, Wikipedia, ArXiv) | `Python` `LangChain` `RAG` `Streamlit` |
-| [**Brain-Tumor-MRIs-PyTorch**](https://github.com/mahmoudsallem/Brain-Tumor-MRIs-PyTorch) | Deep learning computer vision pipeline for MRI brain tumor classification | `PyTorch` `Computer Vision` |
 
 ---
 
